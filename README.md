@@ -138,7 +138,7 @@ As an API endpoint: Yes. Save the repeat no-show list as an endpoint in Cotlet a
 
 #### Can ChatGPT or Claude fill cancelled slots in Ovatu from the waitlist and message the clients?
 
-Partly. Ovatu's own waitlist alerts waitlisted customers when a slot opens. With Cotlet, ChatGPT or Claude reads the Waitlist under Appointments in your signed-in account, matches open requests to slots freed up this week and drafts a message to each person. Nothing is sent until you say yes.
+Yes. Ovatu's own waitlist alerts waitlisted customers when a slot opens. With Cotlet, an automation reads the Waitlist under Appointments in your signed-in account every morning in the cloud, matches requests to freed slots and messages each person. Nothing is sent until you say yes to the rule once. After that it runs on its own, with your computer off.
 
 Ask your agent: "Show open Ovatu waitlist requests that match slots freed up this week and draft a message to each person. I approve before anything is sent."
 
